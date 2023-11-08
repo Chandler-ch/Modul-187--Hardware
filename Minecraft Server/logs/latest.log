@@ -1,0 +1,3 @@
+[10:16:18] [Server Watchdog/ERROR]: Considering it to be crashed, server will forcibly shutdown.
+[10:16:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 70861376ms or 1417227 ticks behind
+[10:16:20] [Server Watchdog/ERROR]: This crash report has been saved to: C:\Schule\Module\Modul 187 Hardware\Minecraft Server\.\crash-reports\crash-2022-12-21_10.16.20-server.txt
